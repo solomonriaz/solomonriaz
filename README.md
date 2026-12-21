@@ -1,6 +1,6 @@
 # Solomon
 
-I build ML systems and measure them honestly. Every project reports a real number, and where the method breaks.
+I build machine learning systems and measure them honestly. Every project reports a real number, and where the method breaks.
 
 [solomonriaz.com](https://solomonriaz.com)
 
